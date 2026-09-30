@@ -1,93 +1,164 @@
-<h1 align="center">Hi 👋, I'm Arivazhagan B</h1>
-<h3 align="center">Full Stack Developer</h3>
+<h1 align="center">Arivazhagan B</h1>
+
+<p align="center">
+  <strong>Software Developer Intern | Backend / Full-Stack Developer</strong>
+</p>
+
+<p align="center">
+  <a href="https://portfolioarivazhagan.vercel.app/">Portfolio</a> •
+  <a href="https://www.linkedin.com/in/arivazhagan-b-5b64a6320">LinkedIn</a> •
+  <a href="https://leetcode.com/u/ARIVAZHAGANB/">LeetCode</a>
+</p>
 
 ---
 
-📍 **Location:** Perambalur, Tamil Nadu  
-📞 **Phone:** +91 7806870589  
-📧 **Email:** barivazhagan7@gmail.com  
+## About
 
-🔗 [Portfolio](https://portfolioarivazhagan.vercel.app/) • [LinkedIn](https://www.linkedin.com/in/arivazhagan-b-5b64a6320) • [GitHub](https://github.com/ARIVAZHAGAN7B) • [LeetCode](https://leetcode.com/u/ARIVAZHAGANB/)
+Software Developer Intern and B.E. Computer Science student focused on backend and full-stack development.
 
----
+Currently working with **Frappe Framework and ERPNext**, developing custom business applications, workflows, reports, permissions, validations, and automation.
 
-### 👨‍💻 About Me
-FullStack Developer specializing in MERN stack and backend development, with strong problem-solving skills in Data Structures and Algorithms. Experienced in building scalable web applications, real-time systems, and API-driven architectures.
+I also build backend systems using **Node.js, Express.js, MySQL, Redis, Socket.IO, and Docker**, with an interest in performance optimization, scalable APIs, and system design.
 
-## 🧰 Complete Tech Stack
-
-### 🖥️ Programming Languages
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-
-### 🌐 Frontend & Styling
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux&logoColor=white)
-
-### ⚙️ Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white)
-
-
-
-### ☁️ DevOps & Infrastructure
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-
-### 🗃️ Databases & Tools
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-
-### 🧪 Testing & Productivity
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
----
+* Software Developer Intern at Aerele Technologies
+* Backend and full-stack development
+* 400+ LeetCode problems solved
+* Experience with performance testing using k6
+* Interested in backend engineering, distributed systems, and scalable applications
 
 ---
 
+## Technical Skills
 
-### 🏗️ Noteworthy Projects
+**Languages**
+Java, C/C++, JavaScript (ES6+), Python, SQL
 
-- **GM Portal** – group Lifecycle and automation jobs  
-  `Built scalable REST APIs supporting 2K+ concurrent users and 5K+ daily active user.
-Implemented background job processing using cron jobs, reducing manual workflow effort by 70%.
-Engineered real-time, rule-driven workflows handling phases, eligibility, and memberships`  
-  🔗 [BePlaced](https://github.com/ARIVAZHAGAN7B/groupManagement)
+**Backend**
+Node.js, Express.js, Frappe Framework, ERPNext, REST APIs, Socket.IO
 
-  
-- **Cropio** – AI-Powered Sustainable Farming  
-  `Crop recommendation, CNN-based disease detection, subsidy API integration`  
-  🔗 [GitHub](https://github.com/ARIVAZHAGAN7B/cropio)
----
+**Frontend**
+React.js, Redux Toolkit
 
-### 🏆 Certifications & Achievements
+**Databases & Caching**
+MySQL, MariaDB, MongoDB, Redis
 
-- ✅ JavaScript Algorithms and Data Structures – FreeCodeCamp  
-- ✅ Machine Learning – Coursera (deeplearning.ai) 
+**Cloud & DevOps**
+AWS (EC2, RDS, S3, Lambda), Docker, Nginx
 
----
+**Machine Learning**
+TensorFlow, PyTorch, XGBoost, CNN
 
-<table>
-  <tr>
-    <td><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARIVAZHAGAN7B&layout=compact&theme=tokyonight" alt="Top Languages" /></td>
-    <td><img src="https://github-readme-stats.vercel.app/api?username=ARIVAZHAGAN7B&show_icons=true&theme=tokyonight" alt="GitHub Stats" /></td>
-    <td><a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ARIVAZHAGAN7B&theme=tokyonight" alt="GitHub Streak" /></a></td>
-  </tr>
-</table>
-
-
-### 💬 Fun Facts
-
-- ♟️ Competitive Chess Player  
-- 🔍 Enjoys building in public & solving LeetCode challenges  
-- 🧠 Passionate about optimization, clean code, and automation
+**Tools**
+Git, GitHub, Postman
 
 ---
 
-⭐ *Feel free to connect or collaborate — always open to opportunities!*  
+## Experience
+
+### Software Developer Intern — Aerele Technologies
+
+**July 2026 – Present**
+
+Working on enterprise applications using Frappe Framework and ERPNext.
+
+* Building custom DocTypes and business workflows
+* Implementing server-side validation and document lifecycle automation
+* Developing reports and business automation
+* Implementing role-based access control and permissions
+* Working with scheduled background jobs and enterprise workflows
+
+---
+
+## Projects
+
+### GM Portal — Automated Group Lifecycle & Evaluation System
+
+**React 19 · Redux Toolkit · Node.js · Express.js · MySQL 8 · Redis · Socket.IO · Google Gemini API**
+
+Full-stack management platform for group lifecycle management, evaluations, approvals, and real-time operations.
+
+* Load-tested with **2K+ concurrent users and 1,234+ RPS**
+* Achieved **sub-75ms median latency**
+* Implemented Node.js multi-core clustering
+* Built dual-tier caching using Redis with an in-memory fallback
+* Optimized database queries using composite B-Tree covering indexes
+* Reduced complex query execution time by **97%**
+* Automated group lifecycle and multi-tier approval workflows
+* Reduced manual administration effort by **70%**
+* Built authenticated real-time notifications using Socket.IO
+* Integrated Google Gemini API for automated query resolution
+* Used k6 and custom performance test suites for load testing
+
+[Repository](https://github.com/ARIVAZHAGAN7B/groupManagement)
+
+---
+
+### Corpio — AI-Powered Farm-to-Market Platform
+
+**React · Node.js · Express.js · MongoDB · Socket.IO · Python · TensorFlow/PyTorch · XGBoost**
+
+Agriculture platform combining real-time market information with machine-learning-based agricultural recommendations.
+
+* Built a real-time dealer marketplace with crop pricing, bidding, and inventory matching
+* Implemented real-time communication using Socket.IO
+* Integrated 5+ external APIs for mandi prices, weather, and government subsidies
+* Trained a CNN model achieving **90%+ accuracy** for leaf disease classification
+* Built an XGBoost crop recommendation model
+* Used soil, meteorological, and regional harvest data for recommendations
+
+[Repository](https://github.com/ARIVAZHAGAN7B/cropio)
+
+---
+
+## Problem Solving
+
+**400+ LeetCode problems solved**
+
+Focused on:
+
+* Data Structures and Algorithms
+* Problem Solving
+* SQL
+* Backend Engineering
+
+[LeetCode Profile](https://leetcode.com/u/ARIVAZHAGANB/)
+
+---
+
+## Education
+
+**Bannari Amman Institute of Technology**
+B.E. Computer Science and Engineering, 2023 – 2027
+CGPA: 7.6 / 10
+
+---
+
+## Certifications
+
+* JavaScript Algorithms and Data Structures — freeCodeCamp
+* Machine Learning — Coursera / DeepLearning.AI
+
+---
+
+## GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=ARIVAZHAGAN7B&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ARIVAZHAGAN7B&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ARIVAZHAGAN7B&theme=tokyonight"/>
+</p>
+
+---
+
+## Contact
+
+**Email:** [barivazhagan7@gmail.com](mailto:barivazhagan7@gmail.com)
+
+**Location:** Perambalur, Tamil Nadu, India
+
+[LinkedIn](https://www.linkedin.com/in/arivazhagan-b-5b64a6320) ·
+[Portfolio](https://portfolioarivazhagan.vercel.app/) ·
+[LeetCode](https://leetcode.com/u/ARIVAZHAGANB/)
