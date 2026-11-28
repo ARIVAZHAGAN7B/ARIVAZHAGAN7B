@@ -89,7 +89,7 @@ Full-stack management platform for group lifecycle management, evaluations, appr
 * Integrated Google Gemini API for automated query resolution
 * Used k6 and custom performance test suites for load testing
 
-[Repository](https://github.com/ARIVAZHAGAN7B/groupManagement)
+[Repository](https://github.com/ARIVAZHAGAN7B/groupManagementPortal)
 
 ---
 
